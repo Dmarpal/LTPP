@@ -1,0 +1,8 @@
+#BlueJ class context
+comment0.target=Worm
+comment0.text=\n\ El\ gusano\ se\ mueve\ en\ horizontal\ y\ cambia\ el\ sentido\ al\ llegar\ a\ un\ margen\n
+comment1.params=
+comment1.target=Worm()
+comment2.params=
+comment2.target=void\ act()
+numComments=3

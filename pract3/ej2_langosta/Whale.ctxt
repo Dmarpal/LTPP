@@ -1,0 +1,22 @@
+#BlueJ class context
+comment0.target=Whale
+comment0.text=\n\ La\ ballena\ se\ mueve\ al\ azar\ intentando\ comerse\ a\ la\ langosta\ y\ al\ cangrejo.\n\ Si\ se\ come\ un\ gusano\ o\ la\ langosta,\ va\ aumentando\ el\ tama\u00F1o\n\ Imagen\ dibujada\ con\ codigo\n
+comment1.params=
+comment1.target=Whale()
+comment2.params=
+comment2.target=void\ act()
+comment3.params=
+comment3.target=void\ moverAlAzar()
+comment4.params=
+comment4.target=void\ comerGusano()
+comment5.params=
+comment5.target=void\ comerLangosta()
+comment6.params=
+comment6.target=void\ comerCangrejo()
+comment7.params=
+comment7.target=void\ crecer()
+comment8.params=
+comment8.target=void\ dibujar()
+comment9.params=
+comment9.target=int\ getGusanos()
+numComments=10

@@ -1,0 +1,16 @@
+#BlueJ class context
+comment0.target=CrabWorld
+comment0.text=\n\ Mundo\ del\ cangrejo\n\ \n\ Competicion\ entre\ el\ cangrejo\ (jugador)\ y\ la\ langosta\ por\ comer\ gusanos.\ \n\ Hay\ una\ ballena\ que\ se\ los\ quiere\ comer\ a\ ambos\ \n\ \n\ La\ partida\ acaba\ si...\n\ 1.\ No\ quedan\ gusanos,\ gana\ quien\ haya\ comido\ mas.\ \n\ 2.\ La\ langosta\ se\ come\ al\ cangrejo,\ gana\ la\ langosta\n\ 3.\ La\ ballena\ se\ come\ a\ ambos,\ gana\ la\ ballena.\ \n
+comment1.params=
+comment1.target=CrabWorld()
+comment2.params=
+comment2.target=void\ prepararPartida()
+comment3.params=
+comment3.target=void\ act()
+comment4.params=ganador
+comment4.target=void\ cangrejoComido(java.lang.String)
+comment5.params=
+comment5.target=void\ mostrarMarcador()
+comment6.params=mensaje
+comment6.target=void\ terminar(java.lang.String)
+numComments=7

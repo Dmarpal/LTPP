@@ -1,0 +1,16 @@
+#BlueJ class context
+comment0.target=Lobster
+comment0.text=\n\ La\ langosta\ se\ mueve\ al\ azar\ y\ come\ gusanos.\ \n\ Si\ pilla\ al\ cangrejo,\ se\ lo\ come\ y\ gana\ la\ partida\n
+comment1.params=
+comment1.target=Lobster()
+comment2.params=
+comment2.target=void\ act()
+comment3.params=
+comment3.target=void\ moverAlAzar()
+comment4.params=
+comment4.target=void\ comerGusano()
+comment5.params=
+comment5.target=void\ comerCangrejo()
+comment6.params=
+comment6.target=int\ getGusanos()
+numComments=7
